@@ -13,6 +13,22 @@
 					<key>url</key>
 					<string>https://github.com/bosskin-pro/alfastrahhealthflow-ipa/releases/download/v3.71.0/alfastrahhealthflow.3.71.0.ipa</string>
 				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/alfastrahhealthflow.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/alfastrahhealthflow.png</string>
+				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
